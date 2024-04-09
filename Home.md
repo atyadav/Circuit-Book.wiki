@@ -11,3 +11,7 @@ It consists of a series of Paper Circuit cards, with each card representing a ba
 For guidance on utilizing the cards, refer to the following YouTube video: [YouTube Link](https://youtu.be/Ev0PvsdgItg?si=kxI9LXUboW1CIjqt)
 
 The primary objective of making these cards accessible to the public is to encourage community involvement in refining existing designs, introducing new electronic cards, and facilitating sharing within the community for widespread utilization.
+
+Example of one of the circuits created. 
+
+![Capacitor ](https://github.com/atyadav/Circuit-Book/blob/main/Working_Circuit.JPG)
