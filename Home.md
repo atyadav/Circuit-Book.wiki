@@ -1,5 +1,6 @@
 # Circuit-Book Overview
 
+![Circuit Book](https://github.com/atyadav/Circuit-Book/blob/main/Front_Cover.JPG)
 
 This compilation features my endeavors concerning the Circuit Book Product, encompassing 10 distinct cards/designs.
 
